@@ -1,3 +1,4 @@
 voila un peu de texte
 j'ai modifié ce texte
-j'ai effectué une modif depuis master
+j'ajoute une ligne couleur
+
